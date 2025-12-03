@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Seiday — Your Wish</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="bg-dark-nav">
+  <header class="topbar">
+    <a href="dashboard.html" class="back-arrow">←</a>
+    <div class="top-title">Your Wish</div>
+  </header>
+
+  <main class="mobile-frame scrollable">
+    <div class="wish-card">
+      <p class="wish-instr">I want you to write a wish and a prayer for yourself, write it while really thinking about YOU.</p>
+
+      <textarea id="wishText" class="wish-textarea" placeholder="Type here..." ></textarea>
+      <div class="word-count"><span id="wordCount">0</span>/500 words</div>
+
+      <button id="sendWish" class="btn-primary large">Send</button>
+
+      <div id="wishMessage" class="message-area"></div>
+    </div>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

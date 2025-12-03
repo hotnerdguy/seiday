@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Seiday — Dashboard</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body class="bg-light">
+    <!-- Logout Button -->
+<div class="logout-btn" onclick="logout()">
+  <img src="https://cdn-icons-png.flaticon.com/512/1828/1828479.png" alt="logout">
+</div>
+  <main class="mobile-frame">
+
+    <!-- GRID CARDS -->
+    <section class="grid-cards">
+      <a class="card feature-card" href="ucapan.html">
+        <div class="icon-box">✉️</div>
+        <span>Congratulatory Letter</span>
+      </a>
+
+      <a class="card feature-card" href="little-gift.html">
+        <div class="icon-box">🎁</div>
+        <span>A Little Gift</span>
+      </a>
+
+      <a class="card feature-card" href="wish.html">
+        <div class="icon-box">🙏</div>
+        <span>Your Wish</span>
+      </a>
+
+      <a class="card feature-card" href="plan.html">
+        <div class="icon-box">📝</div>
+        <span>Your Plan</span>
+      </a>
+    </section>
+
+    <p class="dev-note">
+      Developer's Note: Kalau sudah selesai klik semua fiturnya langsung chat mas ya, cantik 💙
+    </p>
+
+  </main>
+
+  <script src="js/app.js"></script>
+  <script>
+function logout() {
+  localStorage.removeItem("loggedInUser");
+  window.location.href = "login.html"; // atau index.html, sesuaikan
+}
+</script>
+
+</body>
+</html>
